@@ -1,0 +1,16 @@
+Name: Recipe
+Id: g=0a98799046f9aa7972d6d0e171a9a2f8
+Type: FolderType
+Children:
+- Name: ' Ingredient01'
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: ' Ingredient02'
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: ' Ingredient03'
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Motor1Alarm
+  Type: BaseDataVariableType
+  DataType: Int32

@@ -1,0 +1,41 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: Temperature
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 32
+  Children:
+  - Name: ns=0;EngineeringUnits
+    Type: EUInformationType
+    DataType: EUInformation
+    DisplayName: {"NamespaceIndex":0,"TextId":"EngineeringUnitsDisplayName"}
+    Children:
+    - Name: UnitId
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 4604232
+    - Name: DisplayName
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+    - Name: Description
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+- File: Recipe/Recipe.yaml
+- File: Types/Types.yaml
+- Name: MyMotor1
+  Id: g=1fcc894c8d29f6cf8443b2fe29a371a7
+  Type: MyMotor
+  Children:
+  - Name: Speed
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 10
+- Name: MyMotor2
+  Id: g=f511aa44b364d154240d33489ec62e9f
+  Type: MyMotor
+  Children:
+  - Name: Speed
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 20
